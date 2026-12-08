@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Seitenzähler in HTML: Was ein Zähler auf der Webseite leistet und wie er in den Quelltext kommt</title>
+<meta name="description" content="Seitenzähler HTML: So funktioniert ein Zähler auf statischen Seiten, wo der Code im Quelltext hingehört und was Sie bei Datenschutz und Zahlen beachten sollten.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.pan21counter.de/blog/seitenzahler-in-html-was-ein-zahler-auf-der-webseite-leistet-und-wie-e/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Seitenzähler in HTML: Was ein Zähler auf der Webseite leistet und wie er in den Quelltext kommt">
+<meta property="og:description" content="Seitenzähler HTML: So funktioniert ein Zähler auf statischen Seiten, wo der Code im Quelltext hingehört und was Sie bei Datenschutz und Zahlen beachten sollten.">
+<meta property="og:url" content="https://www.pan21counter.de/blog/seitenzahler-in-html-was-ein-zahler-auf-der-webseite-leistet-und-wie-e/">
+<meta property="og:site_name" content="pan21counter.de">
+<meta property="og:image" content="https://video.pan21.com/blog-images/img_6b179ddc6083c7.87099708.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://video.pan21.com/blog-images/img_6b179ddc6083c7.87099708.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Seitenzähler in HTML: Was ein Zähler auf der Webseite leistet und wie er in den Quelltext kommt","description":"Seitenzähler HTML: So funktioniert ein Zähler auf statischen Seiten, wo der Code im Quelltext hingehört und was Sie bei Datenschutz und Zahlen beachten sollten.","inLanguage":"de","datePublished":"2026-12-08T06:04:14.390Z","dateModified":"2026-12-08T06:04:14.390Z","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.pan21counter.de/blog/seitenzahler-in-html-was-ein-zahler-auf-der-webseite-leistet-und-wie-e/"},"url":"https://www.pan21counter.de/blog/seitenzahler-in-html-was-ein-zahler-auf-der-webseite-leistet-und-wie-e/","image":"https://video.pan21.com/blog-images/img_6b179ddc6083c7.87099708.jpg","author":{"@type":"Organization","name":"pan21counter.de","url":"https://www.pan21counter.de/"},"publisher":{"@type":"Organization","name":"pan21counter.de","url":"https://www.pan21counter.de/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","name":"Seitenzähler in HTML: Was ein Zähler auf der Webseite leistet und wie er in den Quelltext kommt","itemListElement":[{"@type":"ListItem","position":1,"name":"pan21counter.de","item":"https://www.pan21counter.de/"},{"@type":"ListItem","position":2,"name":"News","item":"https://www.pan21counter.de/blog/"},{"@type":"ListItem","position":3,"name":"Seitenzähler in HTML: Was ein Zähler auf der Webseite leistet und wie er in den Quelltext kommt","item":"https://www.pan21counter.de/blog/seitenzahler-in-html-was-ein-zahler-auf-der-webseite-leistet-und-wie-e/"}]}</script>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif; max-width: 720px; margin: 0 auto; padding: 40px 20px; line-height: 1.7; color: #1a1a1a; }
+  h1 { font-size: 2rem; margin-bottom: 0.5rem; }
+  h2 { font-size: 1.4rem; margin-top: 2rem; }
+  h3 { font-size: 1.15rem; margin-top: 1.5rem; }
+  p { margin: 1rem 0; }
+  a.back { display: inline-block; margin-bottom: 24px; color: #666; text-decoration: none; font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<a class="back" href="https://www.pan21counter.de/">&larr; Zurück zu pan21counter.de</a>
+<h1>Seitenzähler in HTML: Was ein Zähler auf der Webseite leistet und wie er in den Quelltext kommt</h1>
+<figure style="margin:0 0 1.5rem;"><img src="https://video.pan21.com/blog-images/img_6b179ddc6083c7.87099708.jpg" alt="Seitenzähler in HTML: Was ein Zähler auf der Webseite leistet und wie er in den Quelltext kommt" style="width:100%;height:auto;border-radius:8px;" loading="lazy"><figcaption style="font-size:0.78rem;color:#8a9a94;margin-top:0.4rem;">Bild: Pixabay</figcaption></figure>
+<p>Wer eine Webseite in reinem HTML pflegt, hat oft weder Datenbank noch Skriptsprache auf dem Server. Trotzdem soll sichtbar werden, wie oft die Seite aufgerufen wird. Genau dafür gibt es den Seitenzähler: ein kleines Element, das Aufrufe erfasst und die Zahl anzeigt. Dieser Beitrag erklärt, warum HTML allein dafür nicht reicht, wie die Einbindung trotzdem unkompliziert gelingt und worauf Sie achten sollten.</p>
+
+<h2>Warum HTML allein keinen Zähler ergibt</h2>
+<p>HTML beschreibt nur Struktur und Inhalt einer Seite. Es kann nichts speichern und nichts hochzählen. Ein Seitenzähler braucht deshalb immer eine Instanz, die Aufrufe festhält und den aktuellen Stand ausliefert. Das kann ein eigenes serverseitiges Skript sein, etwa in PHP mit einer Textdatei oder Datenbank, oder ein externer Zählerdienst.</p>
+<p>Für einfache statische Seiten ist der externe Dienst meist der bequemste Weg: Sie binden im Quelltext ein kleines Stück Code ein, der Dienst übernimmt Zählung, Speicherung und Darstellung. Ihre Seite bleibt reines HTML.</p>
+
+<h2>Die zwei typischen Einbindungsarten</h2>
+<h3>Bild- oder Grafikzähler</h3>
+<p>Hier wird die Zahl als Grafik vom Zählerserver geladen. Beim Laden der Grafik wird der Aufruf registriert. Im Quelltext sieht das aus wie ein normales Bild-Element, nur dass die Quelle auf den Dienst zeigt. Das ist die schlankste Variante und funktioniert auch in sehr einfachen Umgebungen.</p>
+<h3>Skriptbasierter Zähler</h3>
+<p>Hier wird ein kleines JavaScript eingebunden, das den Aufruf meldet und die Zahl in einen vorgesehenen Platzhalter schreibt. Das erlaubt flexiblere Darstellung, setzt aber voraus, dass der Browser Skripte ausführt.</p>
+<p>Wie das konkret mit PAN21 Counter aussieht, zeigt der Beitrag <a href="https://www.pan21counter.de/blog/zwei-zeilen-im-quelltext-so-bauen-sie-einen-besucherzahler-per-html-co/">Zwei Zeilen im Quelltext: So bauen Sie einen Besucherzähler per HTML-Code ein</a>. Den genauen Code erzeugen und kopieren Sie jeweils aus Ihrem Zähler-Konto, damit Kennung und Optionen stimmen.</p>
+
+<h2>Schritt für Schritt: Code einfügen</h2>
+<ul>
+<li><strong>Code besorgen:</strong> Zähler anlegen, Design wählen und den bereitgestellten HTML-Code kopieren.</li>
+<li><strong>Platz festlegen:</strong> Überlegen Sie, wo die Zahl erscheinen soll, häufig im Footer oder in einer Seitenleiste.</li>
+<li><strong>Einfügen:</strong> Öffnen Sie die HTML-Datei im Editor und setzen Sie den Code an die gewünschte Stelle im <code>body</code>. Bei Skripten, die an das Seitenende gehören, steht er direkt vor dem schließenden <code>body</code>-Tag.</li>
+<li><strong>Hochladen und testen:</strong> Laden Sie die Datei auf den Server und rufen Sie die Seite im Browser auf. Die Zahl sollte erscheinen und beim erneuten Laden sinnvoll reagieren.</li>
+<li><strong>Auf allen Seiten wiederholen:</strong> Bei mehreren statischen Seiten müssen Sie den Code in jede Datei einfügen, sofern Sie keine gemeinsame Vorlage nutzen.</li>
+</ul>
+<p>Ausführlicher beschreibt das der Artikel <a href="https://www.pan21counter.de/blog/besucherzahler-html-code-implementierung-und-integration-in-ihre-websi/">Besucherzähler HTML Code: Implementierung und Integration in Ihre Website</a>.</p>
+
+<h2>Häufige Stolperstellen</h2>
+<h3>Code wird nicht angezeigt</h3>
+<p>Meist ist der Code beim Kopieren unvollständig geblieben, oder ein Editor hat Anführungszeichen durch typografische ersetzt. Prüfen Sie den Quelltext im Browser über die Entwicklerwerkzeuge.</p>
+<h3>Zahl springt bei jedem Neuladen</h3>
+<p>Ein einfacher Zähler unterscheidet oft nicht zwischen neuen Besuchern und mehrfachen Aufrufen derselben Person. Wie streng gezählt wird, hängt vom jeweiligen Dienst ab. Verstehen Sie die Zahl daher als Richtwert, nicht als exakte Messung. Auch Suchmaschinen-Crawler und andere automatische Abrufe können je nach Filterung in die Zahl einfließen.</p>
+<h3>Seite lädt langsamer</h3>
+<p>Jedes externe Element ist eine zusätzliche Anfrage. Bei einem kleinen Zähler fällt das meist kaum ins Gewicht, dennoch lohnt es sich, ihn nicht mehrfach pro Seite einzubinden.</p>
+<h3>Content-Management-Systeme</h3>
+<p>Nutzen Sie statt handgeschriebener Dateien ein CMS, fügen Sie den Code nicht in jede Seite ein, sondern in ein passendes Modul oder Template. Für Joomla ist das im Beitrag <a href="https://www.pan21counter.de/blog/besucherzahler-in-joomla-einbinden-pan21-counter-als-custom-html-modul/">Besucherzähler in Joomla einbinden</a> beschrieben.</p>
+
+<h2>Datenschutz nicht vergessen</h2>
+<p>Ein Zähler verarbeitet technisch zumindest die Anfrage des Browsers, die je nach Ausgestaltung personenbezogene Daten wie die IP-Adresse berühren kann. Wenn Sie in Deutschland oder der EU eine Seite betreiben, sollten Sie daher prüfen, welche Daten der Dienst verarbeitet, ob dafür eine Rechtsgrundlage besteht und ob Ihre Datenschutzerklärung den Zähler benennt. Ob zusätzlich eine Einwilligung nötig ist, hängt von der konkreten Funktionsweise ab. Im Zweifel lassen Sie sich von einer fachkundigen Stelle beraten. Informationen zur Datenverarbeitung stellt der Anbieter in seinen Unterlagen bereit.</p>
+
+<h2>Wann ein Zähler sinnvoll ist</h2>
+<p>Ein sichtbarer Zähler eignet sich für Vereinsseiten, private Projekte oder kleine Informationsangebote, bei denen ein grober Eindruck vom Interesse genügt. Für detaillierte Auswertungen, etwa zu Herkunft oder Verhalten der Besucher, ist er nicht gedacht. Fragen Sie sich vorher, ob die Zahl öffentlich erscheinen soll oder ob ein unsichtbarer Zähler mit Auswertung im Konto besser passt.</p>
+
+<h2>Fazit</h2>
+<p>Ein Seitenzähler in HTML besteht in der Praxis aus einem kleinen Code-Schnipsel, der auf einen Zählerdienst verweist. Sie kopieren ihn, setzen ihn an die passende Stelle im Quelltext, testen die Anzeige und ergänzen die Datenschutzerklärung. So bekommt auch eine einfache statische Seite einen Zähler, ohne dass Sie eigene Server-Technik aufbauen müssen.</p>
+<p style="margin-top:3rem;padding-top:1.5rem;border-top:1px solid #eee"><a href="https://www.pan21counter.de/blog/">Weitere Artikel &rarr;</a></p>
+<footer style="margin-top:2rem;font-size:0.85rem;color:#666"><a href="https://www.pan21counter.de/impressum/">Impressum</a> &middot; <a href="https://www.pan21counter.de/datenschutz/">Datenschutz</a></footer>
+</body>
+</html>
